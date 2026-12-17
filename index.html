@@ -6,9 +6,15 @@
 <title>Revisa · extensão do SOC para o Edge</title>
 <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAD50lEQVR42sWXT2hcVRTGf9+9781kkpmaTIpgCo2aZlEKIrixi9qNIu5cWLG7Uv8gClLRlZsKbroSrRtBqGmRiLqupbgruKyIbtRacGO10eZvk/nz3rvHxXszpJ2ZGpIxHrjMe3Nn3vned75z7jkiNwcEgLGxiedxOmnwmKBe7O3EgsGi4CrBzq2vL3252ac6F5VKfZ+L+UToGQAzY5gmCQDDLoWElxuNxd8BJ0CVyuQDLrIrkmbMLAO0aQ3DrLMkeTO7HlI90Wjc+sMByIe5wnkb8AUrGiYBxTO9mbUlzciHOQBVq/XncPqqeHPP7lgmyRPsmI/KI2eRHioocrsEwJBk2KRGq/UlifFBwvG+Pylpmnb3Qwi53IvPLaMwljVWq9sg52ma0txY7RvS6p4JkiSh1biNi8pIolwud9W+VYsGOW+320xNTfH2W2d69lutFqfffY/J+gSnTp3m8OHHWVj4i5MvvkKSJDjntpzGAwEkScrevZO8/tqrPfvNZpP5+S/4fP4Cs7MHAFhZWSWOY9rt9s4Z2ByCNE03xcyQxM2bC5w9+z6zswdotVpEUcTq2tq2ilf0b9Urinp/Mj29n+np/SRJ0hWphe1VzmjbeWRGHMfd+72T9d0D0AnF+QufcfHi15RKZWZmHt4dAFmW4b3ngw8/4s1TbwAlIANgrHYfznmse7gayIMV18MA4JwjyzLOfXqeuDRGtVYjy7ICXO7IkkXkR0EeS1aQHwNXKoDsAECH+rW1NZaWlnHekyRJoX7lTJgx+uA7lO9/FrkyyfK3rP92htBeQK7SaTt2roGelJOwtEnt4DlGp49jSf51PH6IePwIy989iWUbeUg2hWM4h48clq4Rjx+hsu84oZliWYaFQGi2iMcPMjL1EpatFACGkIZ3KQOsTVR9BFRQ3HGkCMsCUe3R4n3t7n8Oq+HxhPafBZhNTiwD5/I9Cz19znAAWEBRjfbiZdLVn3HluNuFKS5hSULzxhz4XhG67TSWzrleBuSxbIOVH4/R+vtK7kgiXb/Gyg8vkN7+Pk/Hu1JxYD8QglGpjDB7YOYOolUUo1+u/dptSu4QY9YARFQ9hFyZdP0nLF1G0Z6+dWAggA6IZrPZhwkYGRnp33wo14CFRh4aXwFFuRb6sXqvlqw/3Wyt/ZLr9l2DyrAZyw7ZVSTrFvQ+jvqtrQjzHmdAhmTIrjpn+ljDnQG2Oiio8I1GqxOXnXNPFYNJ6T/23ZZUCiF8s3F76WmX1wp3wsyuS+qcrYPPz+1XqlAMJCUzu26ZO9GpA2o0bt0IKUcNuyTJSxr6aCbJSfKGXQopRxuNWzeKhPp/x/N/ALBm3+5uy4xNAAAAAElFTkSuQmCC">
 <meta name="description" content="Baixe a extensão Revisa para o Microsoft Edge e veja o passo a passo para instalar.">
+<meta property="og:title" content="Revisa · extensão do SOC para o Edge">
+<meta property="og:description" content="Lê a sua agenda no SOC, mostra a ficha que não foi gerada e o PDF sem assinatura, e revisa a anamnese. Salvar e assinar é sempre você.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kelsonmendes.github.io/revisa/">
+<meta name="theme-color" content="#ffffff">
 <style>[hidden]{display:none!important} img{max-width:100%}</style>
 </head>
 <body>
+<a class="pular" href="#topo">Pular para o conteúdo</a>
 
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>Revisa · extensão do SOC para o Edge</title>
@@ -1245,5 +1251,62 @@
 })();
 </script>
 
+<style id="acabamento">
+  /* ---------- acabamento profissional (17/12): superfícies simples, cabeçalhos em duas colunas, tipografia mais contida ---------- */
+  :root { --sombra-card: 0 0 0 1px rgb(16 22 48 / .07), 0 1px 2px rgb(16 22 48 / .04), 0 14px 32px -18px rgb(16 22 48 / .16); --raio: 20px; }
+  body { font-size: 15.5px; line-height: 1.65; }
+  h1, h2 { font-weight: 800; }
+  .heroi h1 { font-weight: 800; letter-spacing: -0.042em; }
+  .heroi .lead { font-size: clamp(1.02rem, 1.25vw, 1.12rem); line-height: 1.7; }
+  .frase { font-weight: 700; }
+
+  /* uma superfície só, em vez de bandeja + placa */
+  .casca { padding: 0; border-radius: var(--raio); background: none; box-shadow: none; }
+  .miolo { border-radius: var(--raio); box-shadow: var(--sombra-card); transition: box-shadow .5s var(--saida), translate .5s var(--saida); }
+  .card:hover > .miolo, .n-stat:hover > .miolo { box-shadow: 0 0 0 1px rgb(16 22 48 / .09), 0 2px 4px rgb(16 22 48 / .05), 0 22px 44px -20px rgb(16 22 48 / .24); }
+  .stat.escuro, .nunca .miolo { box-shadow: 0 0 0 1px rgb(255 255 255 / .06) inset, 0 22px 44px -24px rgb(11 13 18 / .55); }
+  .palco2 .miolo { box-shadow: 0 0 0 1px rgb(16 22 48 / .06); }
+
+  /* cabeçalho de seção: título à esquerda, texto de apoio à direita */
+  .cabeca { max-width: none; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 20px 72px; align-items: end; margin-bottom: 52px; }
+  .cabeca .intro { margin: 0 0 6px; max-width: 42ch; justify-self: end; font-size: 1.04rem; }
+  @media (max-width: 900px) { .cabeca { grid-template-columns: minmax(0, 1fr); } .cabeca .intro { justify-self: start; } }
+
+  /* rótulos em frase comum, sem pílula em caixa alta */
+  .card .tag { font: 600 13px/1.2 var(--display); letter-spacing: 0; text-transform: none; color: var(--azul-forte); background: none; padding: 0; border-radius: 0; display: inline-flex; align-items: center; gap: 8px; }
+  .card .tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+  .card h3 { font-size: 1.22rem; letter-spacing: -0.025em; }
+
+  /* estados: linha do tempo aberta, sem caixas */
+  .estado .miolo { background: transparent; box-shadow: none; padding: 6px 6px 0; }
+  .estado .no { width: 44px; height: 44px; border-radius: 12px; box-shadow: 0 0 0 5px var(--papel2), 0 0 0 6px rgb(16 22 48 / .07); }
+  .estado h3 { font-size: 1.08rem; letter-spacing: -0.02em; }
+  .estado p { font-size: 14.5px; line-height: 1.6; max-width: 28ch; }
+
+  /* números */
+  .stat { min-height: 172px; }
+  .stat b { font-weight: 800; }
+  .n-graf .miolo { padding: 30px 30px 26px; }
+  .semana { min-height: 200px; }
+
+  /* navegação mostra onde você está */
+  .ilha nav a.aqui { background: var(--azul-claro); color: var(--azul-forte); }
+
+  /* pular para o conteúdo (teclado) */
+  .pular { position: fixed; left: 16px; top: -60px; z-index: 50; padding: 10px 16px; border-radius: 10px; background: var(--tinta); color: #fff; font: 600 14px/1 var(--display); text-decoration: none; transition: top .25s var(--saida); }
+  .pular:focus { top: 16px; }
+
+  /* instalar */
+  .baixar { border-radius: var(--raio); }
+  .ip-passo { border-radius: var(--raio); }
+
+  @media (max-width: 684px) { .cabeca { margin-bottom: 36px; } .stat { min-height: 0; } }
+</style>
+<script id="nav-aqui">
+  (() => { const links = [...document.querySelectorAll('.ilha nav a[href^="#"]')]; if (!('IntersectionObserver' in window)) return;
+    const mapa = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { links.forEach(a => a.classList.remove('aqui')); mapa.get(e.target.id)?.classList.add('aqui'); } }), { rootMargin: '-45% 0px -50% 0px' });
+    mapa.forEach((a, id) => { const el = document.getElementById(id); if (el) io.observe(el); }); })();
+</script>
 </body>
 </html>
